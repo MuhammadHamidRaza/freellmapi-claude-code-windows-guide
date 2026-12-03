@@ -151,29 +151,6 @@ Open your browser and visit:
 
 The dashboard is where you can manage providers, models, API keys, and related settings.
 
-### Dashboard preview
-
-<!-- Add your own screenshot here after capturing the running dashboard. -->
-<!-- Recommended file: assets/dashboard.png -->
-
-<p align="center">
-  <em>📸 Dashboard screenshot — add your actual FreeLLMAPI dashboard image here.</em>
-</p>
-
-To add a screenshot:
-
-1. Create an `assets` folder in your GitHub repository.
-2. Capture the dashboard while FreeLLMAPI is running.
-3. Save the screenshot as `assets/dashboard.png`.
-4. Replace this placeholder with:
-
-```html
-<p align="center">
-  <img src="assets/dashboard.png" alt="FreeLLMAPI dashboard" width="900"/>
-</p>
-```
-
-**Before uploading:** Hide API keys, tokens, private information, and account details.
 
 ## 5️⃣ Step 5 — Enable Free and Keyless Providers
 
